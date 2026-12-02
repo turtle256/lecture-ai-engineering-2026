@@ -57,7 +57,8 @@
 2026-12-02T13:53:39.035000+00:00 2026/12/02/[$LATEST]fb0be9798bd642ea9fcb3585d4d5b415 REPORT RequestId: cf5a63c7-da2d-4fff-8038-84279a28cc73    Duration: 2130.05 ms    Billed Duration: 2131 ms       Memory Size: 128 MB     Max Memory Used: 92 MB
 ```
 
-- 気づき・疑問：
+- 気づき・疑問：従量制のサービスを使うのは落ち着かない。  
+デプロイ前にemailをマスクしたのに仮パスワードの通知が来た辺りの仕組みがよくわからなかった。  
 
 ## 宿題
 
